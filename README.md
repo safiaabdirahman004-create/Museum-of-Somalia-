@@ -108,7 +108,6 @@ On screens `≤ 900px`, the navigation collapses into a hamburger icon (☰). Ta
 
 - **HTML5** — Semantic page structure
 - **CSS3** — Flexbox layout, animations, media queries
-- **JavaScript (Vanilla)** — Hamburger menu toggle
 - **Google Fonts** — [Poppins](https://fonts.google.com/specimen/Poppins)
 
 ---
